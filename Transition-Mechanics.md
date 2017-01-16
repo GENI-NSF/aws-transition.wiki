@@ -11,6 +11,9 @@ Things to do on the big day:
     sudo geni-manage-maintenance --clear-alert
     ```
 
+1. Shutdown and Snapshot
+ * As always
+
 1. Disable apache service
 
     ```
@@ -18,7 +21,22 @@ Things to do on the big day:
     ```
 
  * See (?) http://askubuntu.com/questions/19320/how-to-enable-or-disable-services
+ * Reboot to test
+
+1. Start DNS transition
+ * ch.geni.net: 52.207.161.119
+ * portal.geni.net: 54.80.225.141
 
 1. Export databases
  * See https://github.com/GENI-NSF/geni-portal/wiki/Data-Migration
  * See https://github.com/GENI-NSF/geni-ch/wiki/Data-Migration
+
+# AWS Portal & Clearinghouse
+
+1. Set maintenance mode
+
+ * _This is a manual process on the clearinghouse host_
+
+1. Import databases
+
+1. Test, Test, Test
