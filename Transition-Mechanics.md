@@ -2,7 +2,7 @@ Things to do on the big day:
 
 # AWS Portal & Clearinghouse
 
-1. Snapshot both AWS hosts
+1. ~~Snapshot both AWS hosts~~ - Done.
 
 1. Set maintenance mode
 
