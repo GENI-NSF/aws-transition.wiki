@@ -33,10 +33,11 @@ Things to do on the big day:
 1. Disable apache service
 
     ```
-    ??? How ???
+    # This should do it:
+    update-rc.d -f apache2 remove
     ```
 
- * See (?) http://askubuntu.com/questions/19320/how-to-enable-or-disable-services
+ * Another method: http://askubuntu.com/questions/19320/how-to-enable-or-disable-services
  * Reboot to test
 
 1. Export databases
