@@ -9,7 +9,12 @@ Things to do on the big day:
  * _N.B. This is a manual process on the AWS clearinghouse host_
 
     ```
-    Document the shell command(s) here.
+    # Portal:
+    sudo geni-manage-maintenance --set-outage \
+        "18-Jan-2017 3:00 p.m. UTC: The GENI Portal is down for scheduled maintenance."
+
+    # Clearinghouse:
+    sudo sh -c 'echo "18-Jan-2017 3:00 p.m. UTC: The GENI Portal is down for scheduled maintenance." > /etc/geni-chapi/geni_maintenance_outage.msg'
     ```
 
 # GPO (nye.gpolab.bbn.com)
@@ -49,3 +54,15 @@ Things to do on the big day:
 1. Import databases
 
 1. Test, Test, Test
+
+1. Clear maintenance mode
+
+ * _N.B. This is a manual process on the AWS clearinghouse host_
+
+    ```
+    # Portal:
+    sudo geni-manage-maintenance --clear-outage
+
+    # Clearinghouse:
+    sudo rm /etc/geni-chapi/geni_maintenance_outage.msg
+    ```
